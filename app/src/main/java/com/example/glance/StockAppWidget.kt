@@ -1,4 +1,4 @@
-package com.example.glanceexample.glance
+package com.example.glance
 
 import android.content.Context
 import androidx.glance.text.Text
